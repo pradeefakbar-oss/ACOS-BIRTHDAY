@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy 19th Birthday Konita Tus Soleha</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<!-- Background Effects -->
+<div id="particles"></div>
+<div id="hearts"></div>
+<div id="stars"></div>
+
+<!-- Fireworks Canvas -->
+<canvas id="fireworks"></canvas>
+
+<!-- Loading Screen -->
+<div id="loader">
+    <div class="loader-content">
+        <div class="crown">👑</div>
+        <h1>Welcome Princess Konita</h1>
+    </div>
+</div>
+
+<!-- Main Container -->
+<div class="container">
+
+    <!-- PAGE 1 -->
+    <section class="page active">
+        <div class="glass royal">
+            <div class="crown-large">👑</div>
+
+            <h1 class="main-title">
+                KONITA TUS SOLEHA
+            </h1>
+
+            <h2>28 Juni 2026</h2>
+
+            <h3>Happy 19th Birthday</h3>
+
+            <p>
+                Hari ini adalah hari yang sangat spesial,
+                karena tepat pada hari ini lahir seseorang
+                yang begitu berharga dan istimewa.
+            </p>
+
+            <button class="next-btn">
+                Enter The Kingdom 💙
+            </button>
+        </div>
+    </section>
+
+    <!-- PAGE 2 -->
+    <section class="page">
+        <div class="glass">
+            <h1>💙 Halo Sayangku</h1>
+
+            <p>
+                Selamat ulang tahun sayang.
+
+                Aku berharap hari ini menjadi salah satu
+                hari terbaik dalam hidupmu.
+
+                Hari dimana kamu tersenyum lebih banyak,
+                tertawa lebih lepas,
+                dan merasa sangat dicintai.
+            </p>
+
+            <button class="next-btn">Lanjut ✨</button>
+        </div>
+    </section>
+
+    <!-- PAGE 3 -->
+    <section class="page">
+        <div class="glass">
+            <h1>🌹 Kenapa Kamu Spesial?</h1>
+
+            <p>
+                Karena kehadiranmu selalu membawa warna.
+
+                Karena senyummu selalu berhasil membuat
+                suasana menjadi lebih indah.
+
+                Karena kamu adalah kamu.
+
+                Dan itu sudah lebih dari cukup untuk
+                menjadi seseorang yang spesial.
+            </p>
+
+            <button class="next-btn">Lanjut ✨</button>
+        </div>
+    </section>
+
+    <!-- PAGE 4 -->
+    <section class="page">
+        <div class="glass">
+            <h1>🎂 19 Tahun yang Hebat</h1>
+
+            <p>
+                Semoga di usia yang baru ini,
+                semua impianmu semakin dekat.
+
+                Semoga kebahagiaan selalu datang.
+
+                Semoga kesehatan selalu menyertaimu.
+
+                Dan semoga semua doa baikmu
+                dikabulkan satu per satu.
+            </p>
+
+            <button class="next-btn">Lanjut ✨</button>
+        </div>
+    </section>
+
+    <!-- PAGE 5 -->
+    <section class="page">
+        <div class="glass photo-page">
+
+            <h1>📸 Princess Gallery</h1>
+
+            <img src="assets/images/konita1.jpg" class="photo">
+
+            <button class="next-btn">Lanjut ✨</button>
+
+        </div>
+    </section>
+
+    <!-- PAGE 6 -->
+    <section class="page">
+        <div class="glass photo-page">
+
+            <h1>💙 Beautiful Smile</h1>
+
+            <img src="assets/images/konita2.jpg" class="photo">
+
+            <button class="next-btn">Lanjut ✨</button>
+
+        </div>
+    </section>
+
+    <!-- PAGE 7 -->
+    <section class="page">
+        <div class="glass photo-page">
+
+            <h1>👑 My Princess</h1>
+
+            <img src="assets/images/konita3.jpg" class="photo">
+
+            <button class="next-btn">Lanjut ✨</button>
+
+        </div>
+    </section>
+
+    <!-- PAGE 8 -->
+    <section class="page">
+        <div class="glass">
+
+            <h1>💌 Surat Untuk Konita</h1>
+
+            <p>
+                Terima kasih karena sudah hadir.
+
+                Terima kasih untuk semua perhatian kecil.
+
+                Terima kasih untuk semua senyuman.
+
+                Dan terima kasih karena menjadi
+                seseorang yang sangat berarti.
+
+                Aku berharap kamu selalu bahagia,
+                selalu sehat,
+                dan selalu dikelilingi oleh orang-orang
+                yang menyayangimu.
+            </p>
+
+            <button class="next-btn">Lanjut ✨</button>
+
+        </div>
+    </section>
+
+    <!-- PAGE 9 -->
+    <section class="page">
+        <div class="glass countdown-page">
+
+            <h1>✨ Surprise Is Coming ✨</h1>
+
+            <div id="countdown">
+                3
+            </div>
+
+            <button class="next-btn">
+                Reveal Surprise 🎆
+            </button>
+
+        </div>
+    </section>
+
+    <!-- PAGE 10 -->
+    <section class="page">
+        <div class="glass final-page">
+
+            <div class="crown-large">👑</div>
+
+            <h1>
+                HAPPY 19TH BIRTHDAY
+            </h1>
+
+            <h2>
+                KONITA TUS SOLEHA
+            </h2>
+
+            <p>
+                You Are My Princess 💙
+            </p>
+
+            <p>
+                I Love You So Much
+            </p>
+
+            <button id="surpriseBtn">
+                Celebrate 🎉
+            </button>
+
+        </div>
+    </section>
+
+    <!-- PREMIUM SURPRISE PAGE -->
+    <section class="page premium-page">
+        <div class="glass premium-card">
+            <div class="crown-large">👑</div>
+
+            <h1>PREMIUM SURPRISE</h1>
+
+            <p>
+                Semua doa, cinta, dan harapanmu dikemas dalam momen spesial ini.
+            </p>
+
+            <div class="premium-gift">💎</div>
+
+            <button class="next-btn">Back To Kingdom 💫</button>
+        </div>
+    </section>
+
+</div>
+
+<div id="confetti"></div>
+
+<!-- Navigation -->
+<div class="navigation">
+
+    <button id="prevBtn">
+        ⬅
+    </button>
+
+    <button id="nextBtn">
+        ➡
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
